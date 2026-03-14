@@ -1,0 +1,31 @@
+# Micro Center Stock Alert - Configuration
+
+products:
+  - url: "https://www.microcenter.com/product/690032/asus-nvidia-geforce-rtx-5090-rog-astral-overclocked-triple-fan-32gb-gddr7-pcie-50-graphics-card"
+    name: "ASUS ROG RTX 5090 Astral"
+  - url: "https://www.microcenter.com/product/698919/asus-nvidia-geforce-rtx-5090-rog-astral-white-overclocked-quad-fan-32gb-gddr7-pcie-50-graphics-card"
+    name: "ASUS ROG RTX 5090 Astral White"
+
+stores:
+  - id: "105"
+    name: "NY - Yonkers"
+  - id: "115"
+    name: "NY - Brooklyn"
+  - id: "145"
+    name: "NY - Flushing"
+  - id: "171"
+    name: "NY - Westbury"
+  - id: "075"
+    name: "NJ - North Jersey"
+  - id: "121"
+    name: "MA - Cambridge (Boston)"
+
+scheduler:
+  interval_min: 180
+  interval_max: 300
+
+browser:
+  chrome_version: 145  # Set to your Chrome major version (Help > About Google Chrome)
+
+notifications:
+  discord_webhook_url: ""  # https://discord.com/api/webhooks/...
